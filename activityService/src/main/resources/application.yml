@@ -1,0 +1,23 @@
+# debug: true
+
+spring:
+  application:
+    name: activity-Service
+
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/fitnessactivity
+      database: fitnessactivity
+
+  ai:
+    vectorstore:
+      mongodb:
+        enabled: false
+
+server:
+  port: 8082
+
+eureka:
+  client:
+    serviceUrl:
+      defaultZone: http://localhost:8761/eureka/
